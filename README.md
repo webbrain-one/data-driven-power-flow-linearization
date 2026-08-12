@@ -1,3 +1,6 @@
+
+</think>
+
 ## data-driven-power-flow-linearization
 
 This code studies a linearized PF model through a data-driven approach.
@@ -8,4 +11,4 @@ This source code is distributed in the hope that it will be helpful for your res
 
 We do request that publications in which this code is adopted, explicitly acknowledge that fact by citing the above mentioned paper.
 
-Note that the Matpower platform and the matlab python engine is required in this code.
+Note that the MATPOWER platform and the MATLAB-Python engine are required for this code.
